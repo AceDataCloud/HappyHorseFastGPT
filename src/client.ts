@@ -11,7 +11,7 @@ export type TaskResult = {
 
 export type GenerateInput = {
   prompt: string;
-  model: string;
+  model?: string | undefined;
   resolution: string;
   ratio: string;
   duration: number;

@@ -9,7 +9,7 @@ export const referenceInputs = {
 };
 const schema = z.object(referenceInputs);
 export type ReferenceInput = z.input<typeof schema>;
-export function referencePayload(input: ReferenceInput & { model: string }) {
+export function referencePayload(input: ReferenceInput) {
   const refs = schema.parse(input);
   if (refs.action === 'image_to_video' && !refs.imageUrl) throw new Error('Image-to-video requires a first frame image.');
   if (refs.action === 'reference_to_video' && !refs.imageUrls?.length) throw new Error('Reference-to-video requires reference images.');

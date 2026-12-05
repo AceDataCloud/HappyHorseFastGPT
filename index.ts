@@ -99,7 +99,7 @@ const batchHandler = createToolHandler({
 export default defineToolSet({
   manifest: {
     pluginId: 'acedataHappyHorse',
-    version: '0.2.7',
+    version: '0.2.8',
     name: { en: 'HappyHorse by Ace Data Cloud', 'zh-CN': 'HappyHorse 视频 · Ace Data Cloud' },
     description: {
       en: 'Generate HappyHorse (Happy Horse) videos through Ace Data Cloud and retrieve the same task.',

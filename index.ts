@@ -99,13 +99,13 @@ const batchHandler = createToolHandler({
 export default defineToolSet({
   manifest: {
     pluginId: 'acedataHappyHorse',
-    version: '0.2.8',
+    version: '0.2.9',
     name: { en: 'HappyHorse by Ace Data Cloud', 'zh-CN': 'HappyHorse 视频 · Ace Data Cloud' },
     description: {
       en: 'Generate HappyHorse (Happy Horse) videos through Ace Data Cloud and retrieve the same task.',
       'zh-CN': '通过 Ace Data Cloud 生成 HappyHorse（Happy Horse）视频并查询同一任务。'
     },
-    versionDescription: { en: 'Update marketplace installation guidance', 'zh-CN': '更新市场安装指引' },
+    versionDescription: { en: 'Update the API key setup guide', 'zh-CN': '更新 API Key 配置说明' },
     author: 'Ace Data Cloud',
     repoUrl: 'https://github.com/AceDataCloud/HappyHorseFastGPT',
     tutorialUrl: 'https://github.com/AceDataCloud/HappyHorseFastGPT#quick-start',
